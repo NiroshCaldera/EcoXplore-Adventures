@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoXplore Adventures - Booking</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
+
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="header">
+        <br>
+        <img src="img/Logo 2.png" alt="Logo" style="border-radius: 20px; overflow: hidden; border: none;"> 
+        </div>
+        <div class="nav-container">
+            <nav class="navbar">
+                <a href="index.html">Home</a>
+                <a href="about-us.html">About Us</a>
+                <a href="tours-&-packages.html">Tours & Packages</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="booking.html" class="active">Booking</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="video-background">
+        <video autoplay muted loop playsinline>
+            <source src="videos/Bg Video.mp4" type="video/mp4">
+        </video>
+        <div class="overlay"></div>
+    </div>
+
+    <main class="content">
+        <section class="booking-intro text-center p-5">
+            <h2>Plan Your Adventure</h2>
+            <p><b>Fill out the form below to express your interest, ask questions, or reserve a spot on one of our eco-friendly tours. Our team will reach out to confirm details and assist you further.</b></p>
+        </section>
+
+    <div class="content1">
+        <div class="booking-form container my-5">
+            <form id="bookingForm" action="php/save_booking.php" method="POST">
+                <div class="mb-3">
+                    <label for="name">Full Name *</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <div class="mb-3">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="mb-3">
+                    <label for="phone">Phone *</label>
+                    <input type="tel" id="phone" pattern="^[0-9]{10}$" placeholder="10-digit number" name="phone" required>
+                </div>
+
+                <div class="mb-3">
+                    <label for="tour">Preferred Tour *</label>
+                    <select id="tour" name="tour" required>
+                        <option value="">-- Select a Tour --</option>
+                        <option>Rainforest Trek</option>
+                        <option>Coastal Cleanup Adventure</option>
+                        <option>Mountain Eco-Hike</option>
+                    </select>
+                </div>
+
+                <div class="row mb-3">
+                    <div class="col">
+                        <label for="startDate">Start Date *</label>
+                        <input type="date" id="startDate" name="startDate" required>
+                    </div>
+                    <div class="col">
+                        <label for="endDate">End Date *</label>
+                        <input type="date" id="endDate" name="endDate" required>
+                    </div>
+                </div>
+
+                <div class="mb-3">
+                    <label for="notes">Additional Notes (Optional)</label>
+                    <textarea id="notes" name="notes" rows="4"></textarea>
+                </div>
+
+                <button type="submit">Submit Booking Request</button>
+            </form>
+        </div>
+    </div>
+    
+    </main>
+        
+    <footer>
+        <div class="footer-content">
+            <span class="contact-info">
+                <b>Contact us: info@ecoxploreadventures.lk | Follow us on</b>
+            </span>
+            <span class="social-icons">
+                <a href="https://www.facebook.com" target="_blank" class="facebook">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="https://www.instagram.com" target="_blank" class="instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+            </span>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
+
+    
+</body>
+</html>
